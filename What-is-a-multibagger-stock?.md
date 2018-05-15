@@ -20,7 +20,7 @@
 			<br />
 			All stocks in a portfolio cannot turn into Multibagger. Probability is 1 out 10 could be a potential multibagger. All players cannot be sachin Tendulkar in cricket team. All stars cannot become Amitabh bachchan.<br />
 			<br />
-			These Stocks are never frontline, but due to high future growth potential, they turn into <b><a href="https://www.multibaggers.co.in/">Multibagger</a></b> either due to business cycle or management capability. What makes a multi-bagger as multibagger is timeand continuous business growth. Multibagger stocks demand high degree of patience. These stocks are not for intraday traders who are out to grab quick profits and exit.<br />
+			These Stocks are never frontline, but due to high future growth potential, they turn into <b>Multibagger</b> either due to business cycle or management capability. What makes a multi-bagger as multibagger is timeand continuous business growth. Multibagger stocks demand high degree of patience. These stocks are not for intraday traders who are out to grab quick profits and exit.<br />
 			<br />
 			They are high momentum stocks. They correct heavily with marketcorrection but then rise back with even more momentum. These are high risk - high return stocks. <strong>Multibagger Stocks</strong> are best investment for wealth building and achieving financial freedom if invested with discipline for long term.</p>
 	</body>
